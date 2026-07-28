@@ -1,16 +1,36 @@
-## Hi there 👋
+# Hi, I'm Avishka Erandi 👋
 
-<!--
-**avishkaerandi/avishkaerandi** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+## About Me
+🎓 Software Engineering Student (Pearson BTEC HND)
 
-Here are some ideas to get you started:
+🌱 Currently learning:
+- UI/UX Design
+- JavaScript
+- Web Development
+- PHP & MySQL
+- Figma
+- Software Engineering
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+💻 Technologies & Tools
+- HTML
+- CSS
+- JavaScript
+- PHP
+- MySQL
+- C#
+- Python
+- SQL Server
+- Git & GitHub
+- Figma
+- Python
+- Visual Studio Code
+
+🚀 Current Projects
+- Eco-Tourism Cloud Platform (UI/UX)
+- Business Support System Assignments
+
+📫 Connect with me
+- LinkedIn: www.linkedin.com/in/avishka-erandi
+- Email: avishkaerandidev@gmail.com
+
+⭐ Thanks for visiting my profile!
