@@ -28,6 +28,7 @@
 🚀 Current Projects
 - Eco-Tourism Cloud Platform (UI/UX)
 - Business Support System Assignments
+- password generator app
 
 📫 Connect with me
 - LinkedIn: www.linkedin.com/in/avishka-erandi
